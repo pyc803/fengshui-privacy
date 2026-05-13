@@ -1,223 +1,677 @@
-Privacy Policy
-
-FengShui AI Last updated: May 2024
-
-This Privacy Policy explains how FengShui AI (“we”, “us”, or “our”) collects, uses, and protects your personal information when you use our mobile and web application. By using FengShui AI, you agree to the practices described in this policy.
-
-1. Who We Are
-
-FengShui AI is a personal destiny and Chinese metaphysics consultation app that uses artificial intelligence to provide readings based on 八字 (BaZi), 紫微 (Zi Wei Dou Shu), 手相 (palm reading), 面相 (face reading), and 奇門遁甲 (Qi Men Dun Jia).
-
-For privacy inquiries, contact us at: fengshuisupport@gmail.com
-
-2. Data We Collect
-
-Account Data:
-
-Full name and email address provided during registration
-
-Encrypted password (managed by Supabase Auth — we never see your plain-text password)
-
-Account creation date and last-seen activity
-
-Profile and Destiny Data:
-
-Date, time, and place of birth (used to calculate BaZi/Four Pillars)
-
-Gender (used for BaZi and face reading interpretations)
-
-Calculated destiny data: Day Master (日主), Four Pillars chart/branch details
-
-Reading session data:
-
-Number of readings performed and session timestamps
-
-Questions you submit for AI interpretation (not permanently stored)
-
-AI-generated responses displayed to you (not permanently stored)
-
-Images (palm and face readings):
-
-Palm and face photographs you voluntarily upload for readings
-
-Images are transmitted in real-time for processing and are not stored on our servers
-
-See Section 4 for full details on image handling
-
-Location approximation (QMDJ only):
-
-You may select your city from a list to calculate how solar time (真太陽時) for 奇門遁甲 charts.
-
-We use only the longitude of the selected city; we do not access your GPS or device location at any time.
-
-3. How We Use Your Data
-
-We use your data solely to provide and improve the app's features:
-
-Delivering readings: your birth data and questions are used to generate personalized BaZi, Zi Wei Dou Shu, and divination readings.
-
-Personalizing your experience: your profile allows the app to reference your specific destiny chart across sessions.
-
-Fixing bugs: session results help us manage service errors and improve reliability.
-
-App security: authentication data keeps your account secure.
-
-We do not:
-
-Sell your personal data to third parties
-
-Use your data for advertising or profiling outside the app
-
-Share your data with third parties except as described in Section 5
-
-4. Image Processing and AI
-
-When you submit a palm or face photograph:
-
-The image is transmitted over an encrypted HTTPS connection to our secure backend server (hosted on Railway).
-
-Our backend forwards the image to Anthropic's Claude API for visual analysis.
-
-The analysis result is returned to you and displayed on screen.
-
-Neither we nor our backend retain the image after the API call completes.
-
-Important disclosures:
-
-Anthropic processes images under their own Privacy Policy and safety guidelines. As of the date of this policy, Anthropic states that API inputs are not used to train their models. We recommend reviewing their current terms independently.
-
-Palm and face images may constitute biometric or sensitive personal data under applicable law (including GDPR and Malaysia’s PDPA). You provide this data voluntarily and may withdraw at any time by simply not using these features.
-
-Do not upload images of third parties without their explicit consent.
-
-5. Third-Party Data Processors
-
-We work with the following trusted processors. Your data may be processed on their infrastructure:
-
-Processor
-
-Role
-
-Location
-
-Supabase
-
-Database, authentication, backend-as-a-service
-
-US (AWS/GCP), Type-2 compliant
-
-Anthropic
-
-AI reading interpretations via Claude API
-
-United States
-
-Railway
-
-Backend API server hosting
-
-United States
-
-Each processor is bound by a commercial data processing agreement and their own privacy policies.
-
-6. Data Retention and Deletion
-
-Account and profile data is retained for as long as your account is active.
-
-Reading session data (context) is released with your session.
-
-Images are not retained beyond the duration of a single API call.
-
-AI responses are displayed in-session and are not saved to our database.
-
-To delete your account and all associated data, contact us at fengshuisupport@gmail.com with the subject line “Account Deletion Request” from your registered email. We will process your request within 30 days and confirm deletion in writing.
-
-7. Your Rights
-
-Depending on your location, you may have the following rights regarding your personal data:
-
-All users
-
-Access: request a copy of the personal data we hold about you
-
-Correction: request correction of inaccurate data (you can update your birth details in-app via Edit Profile)
-
-Deletion: request erasure of your account and all personal data
-
-EU / UK users (GDPR)
-
-In addition to the above:
-
-Portability: receive your data in a structured, machine-readable format
-
-Objection: object to processing based on legitimate interests
-
-Restriction: request we restrict processing of your data in certain circumstances
-
-Lodge a complaint: with your national data protection authority (e.g. ICO in the UK, relevant EU supervisory authority)
-
-Malaysia users (PDPA 2010)
-
-Right to access and correct personal data held about you
-
-Right to withdraw consent for processing at any time
-
-California users (CCPA)
-
-Right to know what personal information is collected and how it is used
-
-Right to request deletion
-
-Right to non-discrimination for exercising your rights
-
-We do not sell personal information as defined under the CCPA
-
-To exercise any of these rights, contact fengshuisupport@gmail.com
-
-8. Children’s Privacy
-
-FengShui AI is not intended for users under the age of 13 (or under 16 in the European Union). We do not knowingly collect personal data from children. If you believe a child has provided us with personal information, please contact us immediately, and we will delete it.
-
-9. No Professional Advice
-
-Readings provided by FengShui AI are for entertainment, cultural exploration, and self-reflection purposes only.
-
-Nothing in the app constitutes:
-
-Medical or psychological advice or diagnosis
-
-Legal or financial advice
-
-A substitute for professional counseling or therapy
-
-Do not make significant life decisions — including health, financial, legal, or relationship decisions — based solely on AI-generated readings. Always consult a qualified professional for matters of consequence.
-
-10. Security
-
-We take reasonable steps to protect your data:
-
-All data is transmitted over encrypted (HTTPS) connections
-
-Database encryption at rest using AES-256
-
-Passwords are hashed and never stored or visible in plain-text
-
-API keys and secrets are stored in secure environment variables, not in the app
-
-No system is 100% secure. In the event of a data breach that affects your rights or freedoms, we will notify you and relevant authorities as required by applicable law.
-
-11. Changes to This Policy
-
-We may update this Privacy Policy from time to time. When we do, we will:
-
-Update the “Last updated” date at the top of this page
-
-Notify you via in-app notification or email for material changes
-
-Your continued use of FengShui AI after changes are posted constitutes acceptance of the updated policy.
-
-12. Contact Us
-
-For any questions, requests, or concerns about this Privacy Policy or how we handle your data:
-
-Email: fengshuisupport@gmail.com
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FengShui AI</title>
+  <style>
+    :root {
+      --gold:        #c9a84c;
+      --gold-light:  #e8cc7a;
+      --gold-dim:    #7a6230;
+      --ink:         #1a1208;
+      --paper:       #faf7f0;
+      --paper-dark:  #f0ead8;
+      --border:      #d9c98a;
+      --text:        #2e2410;
+      --text-muted:  #6b5a35;
+      --red-accent:  #8b1a1a;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: var(--paper);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1a0f00 0%, #2e1a00 60%, #1a0f00 100%);
+      color: var(--gold-light);
+      text-align: center;
+      padding: 3rem 1.5rem 2.5rem;
+      border-bottom: 3px solid var(--gold);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before,
+    header::after {
+      content: '☯';
+      position: absolute;
+      font-size: 8rem;
+      opacity: 0.05;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    header::before { left: -1rem; }
+    header::after  { right: -1rem; }
+
+    .header-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid rgba(201,168,76,0.4);
+      border-radius: 2rem;
+      padding: 0.3rem 1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #fff;
+    }
+
+    header h1 span {
+      color: var(--gold-light);
+    }
+
+    .header-sub {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      color: rgba(232, 204, 122, 0.7);
+      font-style: italic;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* ── Meta bar ── */
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: var(--paper-dark);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 0.85rem 1.25rem;
+      margin-bottom: 2.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .meta-bar strong { color: var(--text); }
+
+    .meta-tag {
+      display: inline-block;
+      background: rgba(201,168,76,0.15);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 0.2rem 0.75rem;
+      font-size: 0.78rem;
+      color: var(--gold-dim);
+    }
+
+    /* ── Section ── */
+    section {
+      margin-bottom: 2.75rem;
+      padding-bottom: 2.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; margin-bottom: 0; }
+
+    section h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      font-size: 1.25rem;
+      color: var(--ink);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.9rem;
+      height: 1.9rem;
+      background: var(--gold);
+      color: var(--ink);
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 0.9rem; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Lists ── */
+    ul, ol {
+      padding-left: 1.5rem;
+      margin-bottom: 0.9rem;
+    }
+    ul { list-style: none; padding-left: 0; }
+    ul li {
+      padding-left: 1.4rem;
+      position: relative;
+      margin-bottom: 0.35rem;
+    }
+    ul li::before {
+      content: '◆';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 0.55rem;
+      top: 0.52em;
+    }
+    ol { list-style: decimal; }
+    ol li { margin-bottom: 0.35rem; }
+
+    /* ── Sub-headings inside sections ── */
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--red-accent);
+      margin: 1.4rem 0 0.5rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── Table ── */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    thead tr {
+      background: linear-gradient(90deg, #2e1a00, #1a0f00);
+      color: var(--gold-light);
+    }
+
+    thead th {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      letter-spacing: 0.06em;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+
+    tbody tr:nth-child(odd)  { background: var(--paper); }
+    tbody tr:nth-child(even) { background: var(--paper-dark); }
+
+    tbody td {
+      padding: 0.75rem 1rem;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody td:first-child { font-weight: 700; color: var(--ink); }
+
+    /* ── Callout boxes ── */
+    .callout {
+      border-left: 4px solid var(--gold);
+      background: rgba(201,168,76,0.08);
+      border-radius: 0 0.4rem 0.4rem 0;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+      font-size: 0.92rem;
+    }
+
+    .callout.warning {
+      border-left-color: var(--red-accent);
+      background: rgba(139,26,26,0.06);
+    }
+
+    .callout p { margin-bottom: 0.4rem; }
+    .callout p:last-child { margin-bottom: 0; }
+
+    .callout strong { color: var(--ink); }
+
+    /* ── "We do not" badge list ── */
+    .deny-list { margin-top: 0.5rem; }
+    .deny-list li::before {
+      content: '✕';
+      color: var(--red-accent);
+      font-size: 0.75rem;
+      top: 0.45em;
+    }
+
+    /* ── Process steps ── */
+    .steps ol {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    .steps ol li {
+      counter-increment: step;
+      padding-left: 2.4rem;
+      position: relative;
+      margin-bottom: 0.6rem;
+    }
+    .steps ol li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0.1em;
+      width: 1.6rem;
+      height: 1.6rem;
+      background: var(--gold);
+      color: var(--ink);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    /* ── Rights grid ── */
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .rights-card {
+      background: var(--paper-dark);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1rem 1.1rem;
+    }
+
+    .rights-card h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dim);
+      margin-bottom: 0.6rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .rights-card ul li { font-size: 0.88rem; }
+
+    /* ── Contact box ── */
+    .contact-box {
+      text-align: center;
+      background: linear-gradient(135deg, #2e1a00, #1a0f00);
+      color: var(--gold-light);
+      border-radius: 0.75rem;
+      padding: 2rem 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-box p { color: rgba(232,204,122,0.8); margin-bottom: 0.75rem; }
+    .contact-box p:last-child { margin-bottom: 0; }
+
+    .contact-email {
+      display: inline-block;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--gold);
+      padding-bottom: 2px;
+      transition: color 0.2s;
+    }
+    .contact-email:hover { color: #fff; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      padding: 1.5rem 1rem 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer span { color: var(--gold-dim); }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .meta-bar { flex-direction: column; align-items: flex-start; }
+      .rights-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header>
+    <div class="header-inner">
+      <div class="brand-badge">☯ FengShui AI</div>
+      <h1>Privacy <span>Policy</span></h1>
+      <p class="header-sub">How we collect, use, and protect your personal information</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Meta bar -->
+    <div class="meta-bar">
+      <div><strong>FengShui AI</strong> — Personal Destiny &amp; Chinese Metaphysics App</div>
+      <div>
+        <span class="meta-tag">Last updated: May 2024</span>
+      </div>
+    </div>
+
+    <p>
+      This Privacy Policy explains how FengShui AI ("we", "us", or "our") collects, uses, and
+      protects your personal information when you use our mobile and web application. By using
+      FengShui AI, you agree to the practices described in this policy.
+    </p>
+
+    <!-- ══ 1. WHO WE ARE ══ -->
+    <section>
+      <h2><span class="sec-num">1</span> Who We Are</h2>
+      <p>
+        FengShui AI is a personal destiny and Chinese metaphysics consultation app that uses
+        artificial intelligence to provide readings based on <strong>八字 (BaZi)</strong>,
+        <strong>紫微 (Zi Wei Dou Shu)</strong>, <strong>手相 (palm reading)</strong>,
+        <strong>面相 (face reading)</strong>, and <strong>奇門遁甲 (Qi Men Dun Jia)</strong>.
+      </p>
+      <div class="callout">
+        <p>For privacy inquiries, contact us at:
+          <strong><a class="contact-email" href="mailto:fengshuisupport@gmail.com">fengshuisupport@gmail.com</a></strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ 2. DATA WE COLLECT ══ -->
+    <section>
+      <h2><span class="sec-num">2</span> Data We Collect</h2>
+
+      <h3>Account Data</h3>
+      <ul>
+        <li>Full name and email address provided during registration</li>
+        <li>Encrypted password (managed by Supabase Auth — we never see your plain-text password)</li>
+        <li>Account creation date and last-seen activity</li>
+      </ul>
+
+      <h3>Profile and Destiny Data</h3>
+      <ul>
+        <li>Date, time, and place of birth (used to calculate BaZi / Four Pillars)</li>
+        <li>Gender (used for BaZi and face reading interpretations)</li>
+        <li>Calculated destiny data: Day Master (日主), Four Pillars chart / branch details</li>
+      </ul>
+
+      <h3>Reading Session Data</h3>
+      <ul>
+        <li>Number of readings performed and session timestamps</li>
+        <li>Questions you submit for AI interpretation (not permanently stored)</li>
+        <li>AI-generated responses displayed to you (not permanently stored)</li>
+      </ul>
+
+      <h3>Images — Palm and Face Readings</h3>
+      <ul>
+        <li>Palm and face photographs you voluntarily upload for readings</li>
+        <li>Images are transmitted in real-time for processing and are <strong>not stored</strong> on our servers</li>
+        <li>See Section 4 for full details on image handling</li>
+      </ul>
+
+      <h3>Location Approximation (QMDJ only)</h3>
+      <ul>
+        <li>You may select your city from a list to calculate solar time (真太陽時) for 奇門遁甲 charts</li>
+        <li>We use only the longitude of the selected city — we do <strong>not</strong> access your GPS or device location at any time</li>
+      </ul>
+    </section>
+
+    <!-- ══ 3. HOW WE USE YOUR DATA ══ -->
+    <section>
+      <h2><span class="sec-num">3</span> How We Use Your Data</h2>
+      <p>We use your data solely to provide and improve the app's features:</p>
+      <ul>
+        <li><strong>Delivering readings:</strong> your birth data and questions are used to generate personalised BaZi, Zi Wei Dou Shu, and divination readings.</li>
+        <li><strong>Personalising your experience:</strong> your profile allows the app to reference your specific destiny chart across sessions.</li>
+        <li><strong>Fixing bugs:</strong> session results help us manage service errors and improve reliability.</li>
+        <li><strong>App security:</strong> authentication data keeps your account secure.</li>
+      </ul>
+
+      <h3>We Do Not</h3>
+      <ul class="deny-list">
+        <li>Sell your personal data to third parties</li>
+        <li>Use your data for advertising or profiling outside the app</li>
+        <li>Share your data with third parties except as described in Section 5</li>
+      </ul>
+    </section>
+
+    <!-- ══ 4. IMAGE PROCESSING AND AI ══ -->
+    <section>
+      <h2><span class="sec-num">4</span> Image Processing and AI</h2>
+      <p>When you submit a palm or face photograph:</p>
+
+      <div class="steps">
+        <ol>
+          <li>The image is transmitted over an encrypted HTTPS connection to our secure backend server (hosted on Railway).</li>
+          <li>Our backend forwards the image to Anthropic's Claude API for visual analysis.</li>
+          <li>The analysis result is returned to you and displayed on screen.</li>
+          <li><strong>Neither we nor our backend retain the image after the API call completes.</strong></li>
+        </ol>
+      </div>
+
+      <div class="callout warning">
+        <p><strong>Important disclosures:</strong></p>
+        <p>Anthropic processes images under their own Privacy Policy and safety guidelines. As of the date of this policy, Anthropic states that API inputs are not used to train their models. We recommend reviewing their current terms independently.</p>
+        <p>Palm and face images may constitute biometric or sensitive personal data under applicable law (including GDPR and Malaysia's PDPA). You provide this data voluntarily and may withdraw at any time by simply not using these features.</p>
+        <p>Do not upload images of third parties without their explicit consent.</p>
+      </div>
+    </section>
+
+    <!-- ══ 5. THIRD-PARTY PROCESSORS ══ -->
+    <section>
+      <h2><span class="sec-num">5</span> Third-Party Data Processors</h2>
+      <p>
+        We work with the following trusted processors. Your data may be processed on their
+        infrastructure:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Processor</th>
+              <th>Role</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Supabase</td>
+              <td>Database, authentication, backend-as-a-service</td>
+              <td>US (AWS/GCP), SOC 2 Type-2 compliant</td>
+            </tr>
+            <tr>
+              <td>Anthropic</td>
+              <td>AI reading interpretations via Claude API</td>
+              <td>United States</td>
+            </tr>
+            <tr>
+              <td>Railway</td>
+              <td>Backend API server hosting</td>
+              <td>United States</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Each processor is bound by a commercial data processing agreement and their own privacy policies.</p>
+    </section>
+
+    <!-- ══ 6. DATA RETENTION AND DELETION ══ -->
+    <section>
+      <h2><span class="sec-num">6</span> Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Account and profile data</strong> is retained for as long as your account is active.</li>
+        <li><strong>Reading session data</strong> (context) is released with your session.</li>
+        <li><strong>Images</strong> are not retained beyond the duration of a single API call.</li>
+        <li><strong>AI responses</strong> are displayed in-session and are not saved to our database.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          To delete your account and all associated data, contact us at
+          <strong>fengshuisupport@gmail.com</strong> with the subject line
+          <em>"Account Deletion Request"</em> from your registered email. We will process
+          your request within <strong>30 days</strong> and confirm deletion in writing.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ 7. YOUR RIGHTS ══ -->
+    <section>
+      <h2><span class="sec-num">7</span> Your Rights</h2>
+      <p>
+        Depending on your location, you may have the following rights regarding your personal data:
+      </p>
+
+      <div class="rights-grid">
+        <div class="rights-card">
+          <h4>All Users</h4>
+          <ul>
+            <li><strong>Access</strong> — request a copy of the data we hold about you</li>
+            <li><strong>Correction</strong> — update your birth details via Edit Profile</li>
+            <li><strong>Deletion</strong> — request erasure of your account and all personal data</li>
+          </ul>
+        </div>
+
+        <div class="rights-card">
+          <h4>EU / UK Users (GDPR)</h4>
+          <ul>
+            <li><strong>Portability</strong> — receive data in a machine-readable format</li>
+            <li><strong>Objection</strong> — object to processing based on legitimate interests</li>
+            <li><strong>Restriction</strong> — request restricted processing</li>
+            <li><strong>Lodge a complaint</strong> — with your national data protection authority</li>
+          </ul>
+        </div>
+
+        <div class="rights-card">
+          <h4>Malaysia Users (PDPA 2010)</h4>
+          <ul>
+            <li>Right to access and correct personal data held about you</li>
+            <li>Right to withdraw consent for processing at any time</li>
+          </ul>
+        </div>
+
+        <div class="rights-card">
+          <h4>California Users (CCPA)</h4>
+          <ul>
+            <li>Right to know what personal information is collected and how it is used</li>
+            <li>Right to request deletion</li>
+            <li>Right to non-discrimination for exercising your rights</li>
+            <li>We do not sell personal information as defined under the CCPA</li>
+          </ul>
+        </div>
+      </div>
+
+      <p style="margin-top:1rem;">
+        To exercise any of these rights, contact
+        <a class="contact-email" href="mailto:fengshuisupport@gmail.com">fengshuisupport@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- ══ 8. CHILDREN'S PRIVACY ══ -->
+    <section>
+      <h2><span class="sec-num">8</span> Children's Privacy</h2>
+      <p>
+        FengShui AI is not intended for users under the age of <strong>13</strong> (or under
+        <strong>16</strong> in the European Union). We do not knowingly collect personal data
+        from children. If you believe a child has provided us with personal information, please
+        contact us immediately and we will delete it.
+      </p>
+    </section>
+
+    <!-- ══ 9. NO PROFESSIONAL ADVICE ══ -->
+    <section>
+      <h2><span class="sec-num">9</span> No Professional Advice</h2>
+
+      <div class="callout warning">
+        <p><strong>Readings provided by FengShui AI are for entertainment, cultural exploration, and self-reflection purposes only.</strong></p>
+      </div>
+
+      <p>Nothing in the app constitutes:</p>
+      <ul>
+        <li>Medical or psychological advice or diagnosis</li>
+        <li>Legal or financial advice</li>
+        <li>A substitute for professional counselling or therapy</li>
+      </ul>
+      <p>
+        Do not make significant life decisions — including health, financial, legal, or
+        relationship decisions — based solely on AI-generated readings. Always consult a
+        qualified professional for matters of consequence.
+      </p>
+    </section>
+
+    <!-- ══ 10. SECURITY ══ -->
+    <section>
+      <h2><span class="sec-num">10</span> Security</h2>
+      <p>We take reasonable steps to protect your data:</p>
+      <ul>
+        <li>All data is transmitted over encrypted (HTTPS) connections</li>
+        <li>Database encryption at rest using AES-256</li>
+        <li>Passwords are hashed and never stored or visible in plain-text</li>
+        <li>API keys and secrets are stored in secure environment variables, not in the app</li>
+      </ul>
+      <p>
+        No system is 100% secure. In the event of a data breach that affects your rights or
+        freedoms, we will notify you and relevant authorities as required by applicable law.
+      </p>
+    </section>
+
+    <!-- ══ 11. CHANGES TO THIS POLICY ══ -->
+    <section>
+      <h2><span class="sec-num">11</span> Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. When we do, we will:</p>
+      <ul>
+        <li>Update the "Last updated" date at the top of this page</li>
+        <li>Notify you via in-app notification or email for material changes</li>
+      </ul>
+      <p>
+        Your continued use of FengShui AI after changes are posted constitutes acceptance of
+        the updated policy.
+      </p>
+    </section>
+
+    <!-- ══ 12. CONTACT US ══ -->
+    <section>
+      <h2><span class="sec-num">12</span> Contact Us</h2>
+      <p>For any questions, requests, or concerns about this Privacy Policy or how we handle your data:</p>
+
+      <div class="contact-box">
+        <p>Reach our privacy team at</p>
+        <a class="contact-email" href="mailto:fengshuisupport@gmail.com">fengshuisupport@gmail.com</a>
+        <p style="margin-top:1rem; font-size:0.85rem;">
+          We aim to respond to all privacy-related enquiries within <strong>30 days</strong>.
+        </p>
+      </div>
+    </section>
+
+  </div><!-- /container -->
+
+  <footer>
+    <p>&copy; 2024 <span>FengShui AI</span>. All rights reserved. &nbsp;|&nbsp; Last updated: May 2026</p>
+  </footer>
+
+</body>
+</html>
